@@ -1,9 +1,9 @@
 # mygames
-Collection of small Python/pygame example games used for learning and experimentation.
+Collection of small Python and pygame examples used for learning and experimentation.
 
 This repository contains several standalone game examples (procedural pygame scripts) you can run, study, and modify.
 
-**Games included:**
+**Examples included:**
 - `Cannon_Shot/` — simple cannon vs. falling asteroids (`Cannon_Shot_game`).
 - `Hang_Man/` — Hangman implementation (`Hang_Man_Code`, uses `Hang_man_Word.txt`).
 - `pacman/` — a small Pac-Man style demo (`mygame.py`).
@@ -11,6 +11,7 @@ This repository contains several standalone game examples (procedural pygame scr
 - `rocket_game/` — rocket game demo (`game.py`).
 - `SONAR/` — Sonar treasure hunting game (`Sonar-Only-Terminal.py`).
 - `tic-tac-toe/` — Tic-Tac-Toe examples (`Tic-Tak-Toe.py` and `Pygame/Faster_Tic_Tack_Toe.py`).
+- `Linked_Lists.py/` — a singly linked-list example (`Linked_lists.py`).
 
 **Quick start (requirements)**
 - **Python:** 3.8+ recommended.
@@ -33,6 +34,7 @@ python3 pacman/mygame.py
 python3 "Ping Pong/Ping_Pong.py"
 python3 rocket_game/game.py
 python3 tic-tac-toe/Tic-Tak-Toe.py
+python3 Linked_Lists.py/Linked_lists.py
 ```
 
 Note: some files in this repo are plain Python scripts without a `.py` extension (for example `Cannon_Shot/Cannon_Shot_game`). Use `python3 <file>` to run them or add a `.py` extension if you prefer.
