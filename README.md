@@ -13,16 +13,18 @@ This repository contains several standalone game examples (procedural pygame scr
 - `tic-tac-toe/` — Tic-Tac-Toe examples (`Tic-Tak-Toe.py` and `Pygame/Faster_Tic_Tack_Toe.py`).
 - `Linked_Lists.py/` — a singly linked-list example (`Linked_lists.py`).
 
+The linked-list example demonstrates adding nodes at the beginning or end, searching by value, deleting a node, and printing the list. Run it with `python3 Linked_Lists.py/Linked_lists.py`.
+
 **Quick start (requirements)**
 - **Python:** 3.8+ recommended.
-- **Dependencies:** `pygame` (install with pip).
+- **Dependencies:** `pygame` for the game examples. The linked-list example uses only the Python standard library.
 
 Install pygame in a virtual environment:
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install pygame
+pip install -r requirements.txt
 ```
 
 **Run a game**
